@@ -1,0 +1,54 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+.box1{
+    text-align: center ;
+    text-transform: uppercase;
+}
+
+.name{
+    color: yellow;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#about{
+    text-align: center ;
+    border-color: white;
+    border-style: solid;
+    border-width: 2px;
+    padding: 30px;
+}
+img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.box2{
+    border: 2px solid gold;
+    margin: 10px;
+    padding: 30px;
+}
+
+.box3{
+    background-color: gray;
+    color: black;
+    border-color: white;
+    border-style: solid;
+    border-width: 2px;
+    margin: 10px;
+    padding: 30px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Profile</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="box1">
+      <h1 class="name">Ananthavel B</h1>
+      <p>Aspiring MERN Stack Developer</p>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact-form">Contact Form</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+        <section id="about">
+        <h2>About Me</h2>
+        <img src="images/my-image.jpg" alt="Ananthavel B" width="200" />
+        <p class="box2">
+          I am Ananthavel, a final-year B.Tech Computer Science and Business
+          Systems (CSBS) student at Solamalai College of Engineering, Madurai.
+          Expected graduation: May 2027.
+        </p>
+        <p class="box3">
+          I am learning full-stack web development and aiming for a MERN
+          developer role.
+        </p>
+      </section>
+      <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+          <li>
+            HTML
+            <ul>
+              <li>Semantic tags</li>
+              <li>Forms and validation</li>
+              <li>Tables, lists, links, images</li>
+            </ul>
+          </li>
+          <li>Git and GitHub (basics)</li>
+        </ul>
+
+        <h3>Currently Learning</h3>
+        <ul>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>React, Node.js, MongoDB</li>
+        </ul>
+      </section>
+      <section id="contact-form">
+        <h2>Contact form</h2>
+        <form action="#" method="post">
+            <table>
+              <tr>
+                <td><label for="name">Name:</label></td>
+                <td><input type="text" name="name" id="name" required /></td>
+              </tr>
+              <tr>
+                <td><label for="email">Email:</label></td>
+                <td><input type="email" name="email" id="email" required /></td>
+              </tr>
+              <tr>
+                <td><label for="comment">Comment:</label></td>
+                <td><textarea name="comment" id="comment" rows="4" cols="30" required></textarea></td>
+              </tr>
+            </table>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2026 Ananthavel B. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
